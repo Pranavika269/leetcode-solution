@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Pranavika269/leetcode-solution/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Pranavika269/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pranavika269/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/Pranavika269/leetcode-solution/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Pranavika269/leetcode-solution/tree/master/0169-majority-element) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Pranavika269/leetcode-solution/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/Pranavika269/leetcode-solution/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/Pranavika269/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/Pranavika269/leetcode-solution/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Pranavika269/leetcode-solution/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Pranavika269/leetcode-solution/tree/master/0160-intersection-of-two-linked-lists) |
@@ -460,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Pranavika269/leetcode-solution/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/Pranavika269/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0168-excel-sheet-column-title](https://github.com/Pranavika269/leetcode-solution/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Pranavika269/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/Pranavika269/leetcode-solution/tree/master/0179-largest-number) |
@@ -718,6 +721,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/Pranavika269/leetcode-solution/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0257-binary-tree-paths](https://github.com/Pranavika269/leetcode-solution/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/Pranavika269/leetcode-solution/tree/master/0401-binary-watch) |
 ## Dynamic Programming
@@ -753,6 +757,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Pranavika269/leetcode-solution/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/Pranavika269/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/Pranavika269/leetcode-solution/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Pranavika269/leetcode-solution/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Pranavika269/leetcode-solution/tree/master/0338-counting-bits) |
@@ -867,6 +872,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Pranavika269/leetcode-solution/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/Pranavika269/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/Pranavika269/leetcode-solution/tree/master/1137-n-th-tribonacci-number) |
 ## Union-Find
 |  |
@@ -906,6 +912,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Pranavika269/leetcode-solution/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/Pranavika269/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
 ## Counting Sort
 |  |
 | ------- |

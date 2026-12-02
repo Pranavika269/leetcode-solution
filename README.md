@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/Pranavika269/leetcode-solution/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pranavika269/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/Pranavika269/leetcode-solution/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/Pranavika269/leetcode-solution/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Pranavika269/leetcode-solution/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Pranavika269/leetcode-solution/tree/master/0179-largest-number) |
@@ -821,6 +822,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0132-palindrome-partitioning-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/Pranavika269/leetcode-solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
+| [0152-maximum-product-subarray](https://github.com/Pranavika269/leetcode-solution/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Pranavika269/leetcode-solution/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0264-ugly-number-ii) |
 | [0322-coin-change](https://github.com/Pranavika269/leetcode-solution/tree/master/0322-coin-change) |

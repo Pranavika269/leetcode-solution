@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Pranavika269/leetcode-solution/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Pranavika269/leetcode-solution/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Pranavika269/leetcode-solution/tree/master/0303-range-sum-query-immutable) |
+| [0312-burst-balloons](https://github.com/Pranavika269/leetcode-solution/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/Pranavika269/leetcode-solution/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Pranavika269/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Pranavika269/leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
@@ -855,6 +856,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Pranavika269/leetcode-solution/tree/master/0198-house-robber) |
 | [0233-number-of-digit-one](https://github.com/Pranavika269/leetcode-solution/tree/master/0233-number-of-digit-one) |
 | [0264-ugly-number-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0264-ugly-number-ii) |
+| [0312-burst-balloons](https://github.com/Pranavika269/leetcode-solution/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/Pranavika269/leetcode-solution/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/Pranavika269/leetcode-solution/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Pranavika269/leetcode-solution/tree/master/0392-is-subsequence) |

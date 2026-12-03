@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Pranavika269/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Pranavika269/leetcode-solution/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/Pranavika269/leetcode-solution/tree/master/0441-arranging-coins) |
+| [0479-largest-palindrome-product](https://github.com/Pranavika269/leetcode-solution/tree/master/0479-largest-palindrome-product) |
 | [0492-construct-the-rectangle](https://github.com/Pranavika269/leetcode-solution/tree/master/0492-construct-the-rectangle) |
 | [0504-base-7](https://github.com/Pranavika269/leetcode-solution/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/Pranavika269/leetcode-solution/tree/master/0507-perfect-number) |
@@ -1158,6 +1159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0479-largest-palindrome-product](https://github.com/Pranavika269/leetcode-solution/tree/master/0479-largest-palindrome-product) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Pranavika269/leetcode-solution/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Topological Sort
 |  |

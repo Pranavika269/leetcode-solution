@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Pranavika269/leetcode-solution/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Pranavika269/leetcode-solution/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0264-ugly-number-ii) |
+| [0273-integer-to-english-words](https://github.com/Pranavika269/leetcode-solution/tree/master/0273-integer-to-english-words) |
 | [0292-nim-game](https://github.com/Pranavika269/leetcode-solution/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Pranavika269/leetcode-solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Pranavika269/leetcode-solution/tree/master/0342-power-of-four) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Pranavika269/leetcode-solution/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/Pranavika269/leetcode-solution/tree/master/0233-number-of-digit-one) |
 | [0234-palindrome-linked-list](https://github.com/Pranavika269/leetcode-solution/tree/master/0234-palindrome-linked-list) |
+| [0273-integer-to-english-words](https://github.com/Pranavika269/leetcode-solution/tree/master/0273-integer-to-english-words) |
 | [0326-power-of-three](https://github.com/Pranavika269/leetcode-solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Pranavika269/leetcode-solution/tree/master/0342-power-of-four) |
 | [0394-decode-string](https://github.com/Pranavika269/leetcode-solution/tree/master/0394-decode-string) |
@@ -532,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/Pranavika269/leetcode-solution/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Pranavika269/leetcode-solution/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Pranavika269/leetcode-solution/tree/master/0257-binary-tree-paths) |
+| [0273-integer-to-english-words](https://github.com/Pranavika269/leetcode-solution/tree/master/0273-integer-to-english-words) |
 | [0290-word-pattern](https://github.com/Pranavika269/leetcode-solution/tree/master/0290-word-pattern) |
 | [0301-remove-invalid-parentheses](https://github.com/Pranavika269/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/Pranavika269/leetcode-solution/tree/master/0344-reverse-string) |

@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Pranavika269/leetcode-solution/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Pranavika269/leetcode-solution/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Pranavika269/leetcode-solution/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pranavika269/leetcode-solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Pranavika269/leetcode-solution/tree/master/0217-contains-duplicate) |
 | [0218-the-skyline-problem](https://github.com/Pranavika269/leetcode-solution/tree/master/0218-the-skyline-problem) |
@@ -522,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/Pranavika269/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/Pranavika269/leetcode-solution/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/Pranavika269/leetcode-solution/tree/master/0205-isomorphic-strings) |
+| [0212-word-search-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0212-word-search-ii) |
 | [0224-basic-calculator](https://github.com/Pranavika269/leetcode-solution/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Pranavika269/leetcode-solution/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Pranavika269/leetcode-solution/tree/master/0257-binary-tree-paths) |
@@ -805,6 +807,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/Pranavika269/leetcode-solution/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
+| [0212-word-search-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0212-word-search-ii) |
 | [0257-binary-tree-paths](https://github.com/Pranavika269/leetcode-solution/tree/master/0257-binary-tree-paths) |
 | [0401-binary-watch](https://github.com/Pranavika269/leetcode-solution/tree/master/0401-binary-watch) |
 ## Dynamic Programming
@@ -997,6 +1000,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Pranavika269/leetcode-solution/tree/master/0130-surrounded-regions) |
 | [0174-dungeon-game](https://github.com/Pranavika269/leetcode-solution/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/Pranavika269/leetcode-solution/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0212-word-search-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pranavika269/leetcode-solution/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0463-island-perimeter](https://github.com/Pranavika269/leetcode-solution/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Pranavika269/leetcode-solution/tree/master/0733-flood-fill) |
@@ -1017,6 +1021,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Pranavika269/leetcode-solution/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/Pranavika269/leetcode-solution/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0140-word-break-ii) |
+| [0212-word-search-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0212-word-search-ii) |
 ## Counting Sort
 |  |
 | ------- |

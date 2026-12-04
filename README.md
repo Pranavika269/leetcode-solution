@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/Pranavika269/leetcode-solution/tree/master/1572-matrix-diagonal-sum) |
 | [1748-sum-of-unique-elements](https://github.com/Pranavika269/leetcode-solution/tree/master/1748-sum-of-unique-elements) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/Pranavika269/leetcode-solution/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
+| [1901-find-a-peak-element-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 | [1920-build-array-from-permutation](https://github.com/Pranavika269/leetcode-solution/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Pranavika269/leetcode-solution/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Pranavika269/leetcode-solution/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -445,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/Pranavika269/leetcode-solution/tree/master/1201-ugly-number-iii) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Pranavika269/leetcode-solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Pranavika269/leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1901-find-a-peak-element-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Pranavika269/leetcode-solution/tree/master/3312-sorted-gcd-pair-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3934-smallest-unique-subarray](https://github.com/Pranavika269/leetcode-solution/tree/master/3934-smallest-unique-subarray) |
@@ -1032,6 +1034,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Pranavika269/leetcode-solution/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Pranavika269/leetcode-solution/tree/master/1572-matrix-diagonal-sum) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/Pranavika269/leetcode-solution/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
+| [1901-find-a-peak-element-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Pranavika269/leetcode-solution/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Probability and Statistics
 |  |

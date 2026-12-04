@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/Pranavika269/leetcode-solution/tree/master/0500-keyboard-row) |
 | [0506-relative-ranks](https://github.com/Pranavika269/leetcode-solution/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Pranavika269/leetcode-solution/tree/master/0561-array-partition) |
+| [0682-baseball-game](https://github.com/Pranavika269/leetcode-solution/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/Pranavika269/leetcode-solution/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Pranavika269/leetcode-solution/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Pranavika269/leetcode-solution/tree/master/0739-daily-temperatures) |
@@ -599,6 +600,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Pranavika269/leetcode-solution/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/Pranavika269/leetcode-solution/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/Pranavika269/leetcode-solution/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/Pranavika269/leetcode-solution/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Pranavika269/leetcode-solution/tree/master/0739-daily-temperatures) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Pranavika269/leetcode-solution/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Monotonic Stack
@@ -622,6 +624,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Pranavika269/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Pranavika269/leetcode-solution/tree/master/0415-add-strings) |
 | [0495-teemo-attacking](https://github.com/Pranavika269/leetcode-solution/tree/master/0495-teemo-attacking) |
+| [0682-baseball-game](https://github.com/Pranavika269/leetcode-solution/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/Pranavika269/leetcode-solution/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Pranavika269/leetcode-solution/tree/master/0867-transpose-matrix) |
 | [1094-car-pooling](https://github.com/Pranavika269/leetcode-solution/tree/master/1094-car-pooling) |

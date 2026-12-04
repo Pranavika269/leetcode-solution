@@ -557,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Pranavika269/leetcode-solution/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/Pranavika269/leetcode-solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Pranavika269/leetcode-solution/tree/master/0415-add-strings) |
+| [0420-strong-password-checker](https://github.com/Pranavika269/leetcode-solution/tree/master/0420-strong-password-checker) |
 | [0434-number-of-segments-in-a-string](https://github.com/Pranavika269/leetcode-solution/tree/master/0434-number-of-segments-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Pranavika269/leetcode-solution/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Pranavika269/leetcode-solution/tree/master/0459-repeated-substring-pattern) |
@@ -724,6 +725,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/Pranavika269/leetcode-solution/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/Pranavika269/leetcode-solution/tree/master/0179-largest-number) |
 | [0409-longest-palindrome](https://github.com/Pranavika269/leetcode-solution/tree/master/0409-longest-palindrome) |
+| [0420-strong-password-checker](https://github.com/Pranavika269/leetcode-solution/tree/master/0420-strong-password-checker) |
 | [0455-assign-cookies](https://github.com/Pranavika269/leetcode-solution/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Pranavika269/leetcode-solution/tree/master/0561-array-partition) |
 | [0781-rabbits-in-forest](https://github.com/Pranavika269/leetcode-solution/tree/master/0781-rabbits-in-forest) |
@@ -1076,6 +1078,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Pranavika269/leetcode-solution/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pranavika269/leetcode-solution/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0407-trapping-rain-water-ii](https://github.com/Pranavika269/leetcode-solution/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/Pranavika269/leetcode-solution/tree/master/0420-strong-password-checker) |
 | [0506-relative-ranks](https://github.com/Pranavika269/leetcode-solution/tree/master/0506-relative-ranks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Pranavika269/leetcode-solution/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/Pranavika269/leetcode-solution/tree/master/0743-network-delay-time) |
